@@ -8,9 +8,9 @@
 I'm a web developer from Puglia, Italy. I design the interface, write the logic behind it and look after the data. I wrote my first lines of code at school, got serious about it in 2021, and I'm still curious about whatever comes next.
 
 <p>
-<a href="https://nicodidonna-webdeveloper.web.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-night.svg"><img src="assets/portfolio-day.svg" height="46" alt="Portfolio"></picture></a>
-<a href="https://linkedin.com/in/nico-didonna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-night.svg"><img src="assets/linkedin-day.svg" height="46" alt="LinkedIn"></picture></a>
-<a href="mailto:nico_didonna@yahoo.it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-night.svg"><img src="assets/email-day.svg" height="46" alt="Email"></picture></a>
+<a href="https://nicodidonna-webdeveloper.web.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-night.svg"><img src="assets/portfolio-day.svg" height="38" alt="Portfolio"></picture></a>
+<a href="https://linkedin.com/in/nico-didonna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-night.svg"><img src="assets/linkedin-day.svg" height="38" alt="LinkedIn"></picture></a>
+<a href="mailto:nico_didonna@yahoo.it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-night.svg"><img src="assets/email-day.svg" height="38" alt="Email"></picture></a>
 </p>
 
 <picture>
