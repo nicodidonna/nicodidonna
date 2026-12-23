@@ -1,84 +1,39 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:38BDF8&height=220&section=header&text=Nico&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Angular%20%26%20PHP%20Developer%20from%20Italy&descAlignY=58&descAlign=50" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-night.svg">
+  <img src="assets/sky-day.svg" width="100%" alt="Nico Didonna, written as a constellation above a city. Someone sits on a rooftop with a laptop, and a thread of light links the laptop to the stars.">
+</picture>
 
-<h1 align="center">Hi 👋, I'm Nico</h1>
-<h3 align="center">Passionate developer focused on clean, modern and user-friendly web experiences</h3>
+### I build web applications, and I still look up
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Angular+%26+PHP+Developer;Building+clean+and+dynamic+web+applications;Currently+exploring+Python%2C+Docker+and+AI;Using+AI+as+a+smart+ally+for+development"
-      alt="Typing SVG"
-    />
-  </a>
+I wrote my first lines of code in high school and realised it was a tool I could shape things with. In 2021 I went back to studying to make it my job. Today I'm a developer near Bari, in the south of Italy, working on both sides of the web: the interfaces people use and the logic behind them.
+
+I like software that feels obvious. If a screen needs explaining, I go back to the screen.
+
+<p>
+<a href="https://nicodidonna-webdeveloper.web.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-night.svg"><img src="assets/portfolio-day.svg" height="40" alt="Portfolio"></picture></a>
+<a href="https://linkedin.com/in/nico-didonna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-night.svg"><img src="assets/linkedin-day.svg" height="40" alt="LinkedIn"></picture></a>
+<a href="mailto:nico_didonna@yahoo.it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-night.svg"><img src="assets/email-day.svg" height="40" alt="Email"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://nicodidonna-webdeveloper.web.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/nico-didonna" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nico_didonna@yahoo.it">
-    <img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+### My sky chart
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/chart-small-night.svg">
+  <source media="(max-width: 600px)" srcset="assets/chart-small-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chart-night.svg">
+  <img src="assets/chart-day.svg" width="100%" alt="A sky chart of skills. The Window, what people see and use: Angular, TypeScript, JavaScript, Bootstrap. The Engine, the logic behind it: PHP, Node.js, REST APIs, Git. The Archive, where everything is kept: MySQL, Firebase. The Telescope, still being mapped: AI, Python, Docker, React.">
+</picture>
 
-## 🚀 About Me
+The solid lines are the tools I work with. The dotted ones are where my curiosity is pointing right now.
 
-<div align="center">
-  💻 I mainly work with <b>Angular</b> and <b>PHP</b> <br>
-  🌐 I enjoy building clean, dynamic and user-focused web applications <br>
-  🔧 I like turning ideas into practical interfaces and solid backend logic <br>
-  🤖 I'm currently studying how AI works and using it as a support tool in development <br>
-  📚 Right now I'm exploring <b>OpenAI API</b>, <b>Python</b>, <b>Docker</b> and modern workflows <br>
-  🇮🇹 Based in Italy, always learning step by step
-</div>
+<details>
+<summary><b>How to read this sky</b></summary>
 
----
+<br>
 
-## 🛠️ Tech Stack
+- My profile picture is looking at the stars. The rest of the page is what they see.
+- The thread of light starts from the laptop: the constellation is being drawn from that rooftop.
+- With the dark theme it is night. With the light theme it is dawn.
+- Wait a few seconds: a shooting star goes by.
 
-<p align="center"><b>Main Stack</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,php,nodejs,express,mysql,firebase&perline=6" alt="Main stack" />
-</p>
-
-<p align="center"><b>Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,npm,postman,ps&perline=7" alt="Tools" />
-</p>
-
----
-
-## 🌱 Currently Exploring
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,docker,react,githubactions&perline=4" alt="Currently exploring" />
-</p>
-
-<p align="center">
-  Learning more about AI concepts, OpenAI API possibilities, and how modern tools can improve development workflows.
-</p>
-
----
-
-## 🌍 Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/nico-didonna" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nicodidonna&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile views" />
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,35:2563EB,70:1E3A8A,100:0F172A&height=120&section=footer" />
-</div>
+</details>
