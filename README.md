@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/city-night.svg">
-  <img src="assets/city-day.svg" width="100%" alt="Nico Didonna, drawn as a comic-book city: every letter is a pink tower with lit windows. Someone sits on the edge of a roof, looking up.">
+  <img src="assets/city-day.svg" width="100%" alt="Nico Didonna, drawn as a comic-book city: every letter is a pink tower with lit windows. Lume, a hooded lamplighter with a long scarf and a lantern, sits on the edge of a roof and switches the windows on.">
 </picture>
 
 ### Complicated underneath. Simple on screen.
